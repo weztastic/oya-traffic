@@ -1,0 +1,33 @@
+:root{--indigo:#1a2161;--danfo:#ffc20d;--clay:#b93a1b;--palm:#00754f;--magenta:#cc1a6b;--cream:#fff2d6;--ink:#17121a}
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf0;color:var(--ink);font:18px/1.6 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+a{color:var(--clay);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--danfo);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.band{height:22px;background:var(--indigo) url("band.svg") repeat-x left bottom/132px 22px}
+header{background:var(--indigo);color:var(--cream)}
+nav{max-width:1040px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+nav a{color:var(--cream);text-decoration:none;font-weight:600;padding:4px 0}
+nav a:hover{text-decoration:underline}
+nav .brand{margin-right:auto;display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px}
+nav .brand img{width:36px;border-radius:8px}
+.hero{max-width:1040px;margin:auto;padding:44px 20px 64px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-size:clamp(44px,8vw,80px);line-height:1;margin:0 0 18px;font-weight:900;text-wrap:balance}
+h2{font-size:30px;line-height:1.2;margin:44px 0 10px;font-weight:900;text-wrap:balance}
+.hero p{font-size:21px;margin:0 0 14px;max-width:34ch}
+.shot{border-radius:34px;border:6px solid var(--ink);width:min(290px,78vw);margin:auto}
+.wrap{max-width:1040px;margin:auto;padding:28px 20px 60px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:34px 0}
+.row:nth-child(even) .shot{order:-1}
+.row h2{margin-top:0}
+.text{max-width:680px;margin:auto;padding:36px 20px 70px}
+.text h1{font-size:44px}
+.text h2{font-size:23px;margin-top:34px}
+.note{font-size:15px;color:#574f58}
+.key{list-style:none;padding:0;margin:18px 0}
+.key li{padding:6px 0 6px 30px;position:relative}
+.key li:before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border-radius:50%;background:var(--c)}
+footer{background:var(--indigo);color:var(--cream);font-size:15px}
+footer div{max-width:1040px;margin:auto;padding:24px 20px;display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{color:var(--cream)}
+@media(max-width:720px){.hero,.row{grid-template-columns:1fr;gap:26px}.hero{padding-top:28px}.row:nth-child(even) .shot{order:0}}
